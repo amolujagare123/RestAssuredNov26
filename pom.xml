@@ -10,25 +10,35 @@
   <name>RestAssuredNov26</name>
   <url>http://maven.apache.org</url>
 
+
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>17</maven.compiler.release>
+    <restassured.version>7.0.0</restassured.version>
   </properties>
 
   <dependencies>
-    <dependency>
-      <groupId>junit</groupId>
-      <artifactId>junit</artifactId>
-      <version>3.8.1</version>
-      <scope>test</scope>
-    </dependency>
-
-    <!-- Source: https://mvnrepository.com/artifact/io.rest-assured/rest-assured -->
+    <!-- REST Assured core -->
     <dependency>
       <groupId>io.rest-assured</groupId>
       <artifactId>rest-assured</artifactId>
-      <version>6.3.0</version>
-  <!--    <scope>test</scope>-->
+      <version>${restassured.version}</version>
     </dependency>
 
+    <!-- JsonPath (needed separately from 7.0.0) -->
+    <dependency>
+      <groupId>io.rest-assured</groupId>
+      <artifactId>json-path-gpath</artifactId>
+      <version>${restassured.version}</version>
+    </dependency>
+
+    <!-- JSON serializer for POJO -> JSON (brings core + annotations itself) -->
+    <dependency>
+      <groupId>tools.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+      <version>3.3.0</version>
+    </dependency>
   </dependencies>
+
+
 </project>

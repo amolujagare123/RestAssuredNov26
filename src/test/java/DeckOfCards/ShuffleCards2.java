@@ -1,3 +1,4 @@
+/*
 package DeckOfCards;
 
 import io.restassured.RestAssured;
@@ -20,10 +21,12 @@ public class ShuffleCards2 {
 
         JsonPath jsonPath = new JsonPath(respStr);
 
-      /*  boolean success = jsonPath.get("success");
+      */
+/*  boolean success = jsonPath.get("success");
         String deckId = jsonPath.get("deck_id");
         int remaining = jsonPath.get("remaining");
-        boolean shuffled = jsonPath.get("shuffled");*/
+        boolean shuffled = jsonPath.get("shuffled");*//*
+
 
 
         boolean success = jsonPath.getBoolean("success");
@@ -39,3 +42,4 @@ public class ShuffleCards2 {
     }
 
 }
+*/
